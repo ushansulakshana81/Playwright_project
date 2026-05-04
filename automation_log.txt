@@ -1,0 +1,11 @@
+2026-05-04 19:27:09,802 - INFO - Loaded 50 rows from Formatted Test cases
+2026-05-04 19:27:09,802 - INFO - Starting automation with headless=False
+2026-05-04 19:27:09,803 - INFO - Selectors: INPUT=textarea[placeholder*="English"], OUTPUT=textarea[placeholder*="Sinhala"], BUTTON=button:has-text("Transliterate")
+2026-05-04 19:27:17,947 - INFO - Opening https://www.pixelssuite.com/chat-translator...
+2026-05-04 19:27:23,002 - INFO - Website loaded successfully
+2026-05-04 19:27:23,239 - INFO - ============================================================
+2026-05-04 19:27:23,239 - INFO - Automation completed!
+2026-05-04 19:27:23,240 - INFO -   Processed: 0
+2026-05-04 19:27:23,240 - INFO -   Errors: 0
+2026-05-04 19:27:23,240 - INFO -   Results saved to: D:\Playwright_project\Assignment 1 - Test cases.xlsx
+2026-05-04 19:27:23,240 - INFO - ============================================================
